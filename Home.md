@@ -1,3 +1,3 @@
 Welcome to the ahackel.github.io wiki!
-* [ ] Test
+* [x] Test
 * [ ] Test2
